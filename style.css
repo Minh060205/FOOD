@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f6f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.page { width: 100%; display:flex; align-items:center; justify-content:center; padding: 20px; }
+
+.card {
+  background: white;
+  width: 560px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(18, 38, 63, 0.08);
+  padding: 28px;
+  text-align: center;
+}
+
+h1 { margin: 0 0 8px 0; color: #2b3a42; }
+.subtitle { margin: 0 0 16px 0; color: #66727a; }
+
+input[type="file"] { margin-bottom: 16px; }
+.preview-box { margin: 0 auto 12px; width: 100%; max-width: 480px; }
+.preview-box img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #e6eaf0;
+  display: block;
+  margin: 0 auto;
+}
+
+.btn {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn:hover { background: #218838; }
+
+.result {
+  margin-top: 18px;
+  text-align: left;
+  border-top: 1px dashed #e6eaf0;
+  padding-top: 12px;
+}
+.result h2 { font-size: 18px; margin: 6px 0; }
+.result .label { color: #d63384; }
+.result .prob { color: #007bff; }
+
+.probabilities ul { list-style: none; padding-left: 0; margin: 8px 0 0 0; }
+.probabilities li { background: #f8fbfa; padding: 8px 10px; margin-bottom: 6px; border-radius: 6px; }
